@@ -1,0 +1,4 @@
+com\petstore\controller\CustomerControllerTest.class
+com\petstore\controller\PetControllerTest.class
+com\petstore\service\PetServiceTest.class
+com\petstore\service\AppointmentServiceTest.class
